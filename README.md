@@ -107,7 +107,7 @@ npm --version
 ### 3. Получите исходники и соберите приложение
 
 ```bash
-sudo git clone https://github.com/llDecsterll/FORTIS.git /opt/fortis
+sudo git clone https://github.com/Burov-Vladislav-IT/FORTIS.git /opt/fortis
 sudo python3 -m venv /opt/fortis/backend/.venv
 sudo /opt/fortis/backend/.venv/bin/python -m pip install -r /opt/fortis/backend/requirements.txt
 cd /opt/fortis/web
@@ -313,3 +313,15 @@ python3 deploy/test-linux-security.py
 - `start.sh` — локальная установка зависимостей, сборка и запуск.
 
 Лицензия репозитория: [GNU GPL v3](LICENSE).
+
+## Авторское право
+
+© Уткин Владислав Вячеславович (Utkin Vladislav Vyacheslavovich). Все права защищены.
+
+Подробная информация — в [COPYRIGHT.md](COPYRIGHT.md).
+
+## Контакты
+
+- E-mail — [Utkin-Vlad@outlook.com](mailto:Utkin-Vlad@outlook.com)
+- Telegram — [@Dexterll](https://t.me/Dexterll)
+- GitHub — [Burov-Vladislav-IT/FORTIS](https://github.com/Burov-Vladislav-IT/FORTIS)
